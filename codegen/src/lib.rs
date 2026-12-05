@@ -277,7 +277,7 @@ pub fn split_syscall_arg<'a>(type_: &Type<'a>) -> impl Iterator<Item = (&'static
 
 pub fn split_syscall_ret<'a, 'b>(type_: &'b Type<'a>) -> impl Iterator<Item = &'b Type<'a>> {
     match type_ {
-        Type::Tuple(inner) => inner.as_slice().iter(),
+        Type::Tuple(inner) => inner.iter(),
         _ => core::slice::from_ref(type_).iter(),
     }
 }

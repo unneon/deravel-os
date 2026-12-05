@@ -1,5 +1,5 @@
 #![feature(abi_riscv_interrupt)]
-#![feature(allocator_api)]
+#![feature(allocator_ext)]
 #![feature(arbitrary_self_types)]
 #![feature(atomic_ptr_null)]
 #![feature(const_convert)]
